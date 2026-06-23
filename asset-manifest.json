@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/jisu0421/todo-list.git/static/css/main.9e7e5a2b.css",
+    "main.js": "/jisu0421/todo-list.git/static/js/main.a1ee551f.js",
+    "static/js/453.0ad5da9f.chunk.js": "/jisu0421/todo-list.git/static/js/453.0ad5da9f.chunk.js",
+    "index.html": "/jisu0421/todo-list.git/index.html",
+    "main.9e7e5a2b.css.map": "/jisu0421/todo-list.git/static/css/main.9e7e5a2b.css.map",
+    "main.a1ee551f.js.map": "/jisu0421/todo-list.git/static/js/main.a1ee551f.js.map",
+    "453.0ad5da9f.chunk.js.map": "/jisu0421/todo-list.git/static/js/453.0ad5da9f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e7e5a2b.css",
+    "static/js/main.a1ee551f.js"
+  ]
+}
